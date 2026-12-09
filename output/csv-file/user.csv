@@ -54,7 +54,7 @@ user_id,city,gender,acquisition_channel,registered_date,last_active_date
 20230102-00000053,central_jakarta,female,organic,2023-01-02,2024-04-18
 20230103-00000054,north_jakarta,male,paid,2023-01-03,2026-11-22
 20230103-00000055,west_jakarta,female,organic,2023-01-03,2025-08-31
-20230103-00000056,west_jakarta,female,organic,2023-01-03,2026-11-21
+20230103-00000056,west_jakarta,female,organic,2023-01-03,2026-12-09
 20230104-00000057,south_tangerang,female,organic,2023-01-04,2026-09-20
 20230104-00000058,west_jakarta,male,organic,2023-01-04,2026-03-28
 20230104-00000059,central_jakarta,female,organic,2023-01-04,2026-11-28
@@ -235,7 +235,7 @@ user_id,city,gender,acquisition_channel,registered_date,last_active_date
 20230209-00000234,east_jakarta,male,paid,2023-02-09,2025-06-08
 20230209-00000235,central_jakarta,female,paid,2023-02-09,2026-12-04
 20230209-00000236,east_jakarta,female,paid,2023-02-09,2024-08-31
-20230209-00000237,east_jakarta,male,paid,2023-02-09,2026-12-05
+20230209-00000237,east_jakarta,male,paid,2023-02-09,2026-12-09
 20230210-00000238,west_jakarta,female,paid,2023-02-10,2026-09-02
 20230210-00000239,west_jakarta,female,paid,2023-02-10,2026-11-15
 20230210-00000240,west_jakarta,male,organic,2023-02-10,2025-03-30
@@ -249,7 +249,7 @@ user_id,city,gender,acquisition_channel,registered_date,last_active_date
 20230211-00000248,south_jakarta,male,organic,2023-02-11,2025-11-08
 20230211-00000249,west_jakarta,male,organic,2023-02-11,2026-11-29
 20230211-00000250,west_jakarta,female,paid,2023-02-11,2025-06-28
-20230212-00000251,south_tangerang,female,organic,2023-02-12,2026-12-08
+20230212-00000251,south_tangerang,female,organic,2023-02-12,2026-12-09
 20230212-00000252,south_jakarta,male,paid,2023-02-12,2024-07-04
 20230212-00000253,west_jakarta,female,organic,2023-02-12,2026-09-20
 20230212-00000254,south_jakarta,female,organic,2023-02-12,2025-11-20
@@ -264,14 +264,14 @@ user_id,city,gender,acquisition_channel,registered_date,last_active_date
 20230214-00000263,east_jakarta,male,organic,2023-02-14,2023-02-20
 20230214-00000264,tangerang_city,male,organic,2023-02-14,2026-11-08
 20230214-00000265,tangerang_city,female,organic,2023-02-14,2026-11-07
-20230214-00000266,west_jakarta,female,organic,2023-02-14,2026-12-06
+20230214-00000266,west_jakarta,female,organic,2023-02-14,2026-12-09
 20230214-00000267,east_jakarta,female,organic,2023-02-14,2025-12-14
 20230214-00000268,east_jakarta,female,organic,2023-02-14,2026-12-06
 20230215-00000269,central_jakarta,female,paid,2023-02-15,2026-11-28
 20230215-00000270,south_jakarta,female,paid,2023-02-15,2026-12-04
 20230215-00000271,tangerang_city,female,organic,2023-02-15,2025-11-23
 20230215-00000272,north_jakarta,male,paid,2023-02-15,2023-08-12
-20230216-00000273,south_tangerang,male,organic,2023-02-16,2026-10-11
+20230216-00000273,south_tangerang,male,organic,2023-02-16,2026-12-09
 20230216-00000274,south_jakarta,male,paid,2023-02-16,2026-08-30
 20230216-00000275,north_jakarta,male,paid,2023-02-16,2026-08-17
 20230216-00000276,west_jakarta,female,organic,2023-02-16,2026-10-14
@@ -314,8 +314,8 @@ user_id,city,gender,acquisition_channel,registered_date,last_active_date
 20230222-00000313,central_jakarta,male,paid,2023-02-22,2024-12-18
 20230222-00000314,central_jakarta,female,organic,2023-02-22,2026-12-06
 20230223-00000315,tangerang_city,female,paid,2023-02-23,2026-11-27
-20230223-00000316,east_jakarta,male,paid,2023-02-23,2026-12-08
-20230223-00000317,south_jakarta,male,organic,2023-02-23,2026-12-06
+20230223-00000316,east_jakarta,male,paid,2023-02-23,2026-12-09
+20230223-00000317,south_jakarta,male,organic,2023-02-23,2026-12-09
 20230223-00000318,west_jakarta,male,organic,2023-02-23,2026-12-05
 20230223-00000319,north_jakarta,female,organic,2023-02-23,2026-10-31
 20230223-00000320,central_jakarta,male,organic,2023-02-23,2026-11-06
@@ -331,7 +331,7 @@ user_id,city,gender,acquisition_channel,registered_date,last_active_date
 20230225-00000330,tangerang_city,male,paid,2023-02-25,2026-11-30
 20230225-00000331,south_jakarta,male,organic,2023-02-25,2026-05-13
 20230225-00000332,south_jakarta,male,paid,2023-02-25,2026-08-31
-20230225-00000333,south_jakarta,male,paid,2023-02-25,2026-11-25
+20230225-00000333,south_jakarta,male,paid,2023-02-25,2026-12-09
 20230225-00000334,south_jakarta,female,paid,2023-02-25,2026-10-19
 20230225-00000335,south_tangerang,female,organic,2023-02-25,2026-12-06
 20230225-00000336,east_jakarta,male,organic,2023-02-25,2026-09-27
@@ -345,7 +345,7 @@ user_id,city,gender,acquisition_channel,registered_date,last_active_date
 20230226-00000344,central_jakarta,female,paid,2023-02-26,2026-09-30
 20230226-00000345,south_jakarta,male,organic,2023-02-26,2026-12-05
 20230226-00000346,west_jakarta,female,organic,2023-02-26,2026-11-11
-20230227-00000347,west_jakarta,male,paid,2023-02-27,2026-12-05
+20230227-00000347,west_jakarta,male,paid,2023-02-27,2026-12-09
 20230227-00000348,tangerang_city,female,paid,2023-02-27,2026-03-13
 20230227-00000349,tangerang_city,male,paid,2023-02-27,2026-08-02
 20230227-00000350,tangerang_city,female,organic,2023-02-27,2026-12-06
@@ -355,7 +355,7 @@ user_id,city,gender,acquisition_channel,registered_date,last_active_date
 20230227-00000354,east_jakarta,female,paid,2023-02-27,2026-10-21
 20230227-00000355,south_jakarta,female,organic,2023-02-27,2026-11-28
 20230227-00000356,south_jakarta,male,organic,2023-02-27,2026-10-31
-20230227-00000357,west_jakarta,male,organic,2023-02-27,2026-12-05
+20230227-00000357,west_jakarta,male,organic,2023-02-27,2026-12-09
 20230227-00000358,east_jakarta,female,organic,2023-02-27,2025-09-20
 20230227-00000359,tangerang_city,female,paid,2023-02-27,2026-12-08
 20230228-00000360,west_jakarta,female,organic,2023-02-28,2026-12-06
@@ -416,7 +416,7 @@ user_id,city,gender,acquisition_channel,registered_date,last_active_date
 20230307-00000415,west_jakarta,female,paid,2023-03-07,2026-12-06
 20230307-00000416,east_jakarta,female,organic,2023-03-07,2025-11-07
 20230307-00000417,east_jakarta,female,organic,2023-03-07,2026-10-23
-20230307-00000418,south_tangerang,male,paid,2023-03-07,2026-11-22
+20230307-00000418,south_tangerang,male,paid,2023-03-07,2026-12-09
 20230307-00000419,central_jakarta,female,organic,2023-03-07,2026-11-19
 20230307-00000420,south_jakarta,female,organic,2023-03-07,2026-12-02
 20230308-00000421,south_jakarta,male,paid,2023-03-08,2026-12-08
@@ -425,7 +425,7 @@ user_id,city,gender,acquisition_channel,registered_date,last_active_date
 20230309-00000424,tangerang_city,male,organic,2023-03-09,2026-09-18
 20230309-00000425,south_tangerang,female,paid,2023-03-09,2026-07-26
 20230309-00000426,east_jakarta,female,organic,2023-03-09,2026-12-05
-20230309-00000427,tangerang_city,male,organic,2023-03-09,2026-11-24
+20230309-00000427,tangerang_city,male,organic,2023-03-09,2026-12-09
 20230309-00000428,west_jakarta,female,organic,2023-03-09,2024-04-05
 20230310-00000429,south_jakarta,male,paid,2023-03-10,2026-11-21
 20230310-00000430,south_jakarta,female,paid,2023-03-10,2026-10-03
@@ -438,7 +438,7 @@ user_id,city,gender,acquisition_channel,registered_date,last_active_date
 20230311-00000437,east_jakarta,female,paid,2023-03-11,2026-10-09
 20230312-00000438,south_tangerang,female,organic,2023-03-12,2026-12-08
 20230312-00000439,west_jakarta,female,paid,2023-03-12,2026-12-06
-20230312-00000440,central_jakarta,male,paid,2023-03-12,2026-12-04
+20230312-00000440,central_jakarta,male,paid,2023-03-12,2026-12-09
 20230312-00000441,south_tangerang,male,paid,2023-03-12,2026-11-01
 20230312-00000442,tangerang_city,male,organic,2023-03-12,2023-07-09
 20230312-00000443,west_jakarta,male,organic,2023-03-12,2026-01-26
@@ -456,8 +456,8 @@ user_id,city,gender,acquisition_channel,registered_date,last_active_date
 20230314-00000455,west_jakarta,male,paid,2023-03-14,2026-02-27
 20230314-00000456,central_jakarta,male,organic,2023-03-14,2026-07-18
 20230314-00000457,south_tangerang,male,organic,2023-03-14,2025-05-01
-20230314-00000458,central_jakarta,male,paid,2023-03-14,2026-12-06
-20230314-00000459,west_jakarta,female,paid,2023-03-14,2026-12-05
+20230314-00000458,central_jakarta,male,paid,2023-03-14,2026-12-09
+20230314-00000459,west_jakarta,female,paid,2023-03-14,2026-12-09
 20230314-00000460,south_tangerang,female,paid,2023-03-14,2026-09-12
 20230315-00000461,north_jakarta,female,paid,2023-03-15,2026-08-23
 20230315-00000462,east_jakarta,female,organic,2023-03-15,2026-11-26
@@ -561,7 +561,7 @@ user_id,city,gender,acquisition_channel,registered_date,last_active_date
 20230327-00000560,central_jakarta,female,paid,2023-03-27,2026-02-24
 20230328-00000561,central_jakarta,male,organic,2023-03-28,2024-08-25
 20230328-00000562,central_jakarta,female,paid,2023-03-28,2026-11-10
-20230328-00000563,west_jakarta,male,organic,2023-03-28,2026-12-08
+20230328-00000563,west_jakarta,male,organic,2023-03-28,2026-12-09
 20230328-00000564,central_jakarta,male,organic,2023-03-28,2026-11-28
 20230328-00000565,west_jakarta,female,organic,2023-03-28,2026-11-21
 20230328-00000566,south_tangerang,female,organic,2023-03-28,2026-12-06
@@ -619,7 +619,7 @@ user_id,city,gender,acquisition_channel,registered_date,last_active_date
 20230407-00000618,west_jakarta,male,organic,2023-04-07,2026-11-26
 20230408-00000619,south_jakarta,female,organic,2023-04-08,2026-12-05
 20230408-00000620,west_jakarta,female,paid,2023-04-08,2024-12-27
-20230409-00000621,central_jakarta,male,organic,2023-04-09,2026-12-08
+20230409-00000621,central_jakarta,male,organic,2023-04-09,2026-12-09
 20230409-00000622,tangerang_city,male,organic,2023-04-09,2025-07-25
 20230409-00000623,central_jakarta,female,organic,2023-04-09,2025-11-23
 20230409-00000624,central_jakarta,male,organic,2023-04-09,2025-01-04
@@ -657,7 +657,7 @@ user_id,city,gender,acquisition_channel,registered_date,last_active_date
 20230420-00000656,central_jakarta,female,organic,2023-04-20,2026-11-29
 20230420-00000657,tangerang_city,male,paid,2023-04-20,2026-11-27
 20230420-00000658,tangerang_city,female,paid,2023-04-20,2026-12-06
-20230421-00000659,central_jakarta,female,paid,2023-04-21,2026-12-03
+20230421-00000659,central_jakarta,female,paid,2023-04-21,2026-12-09
 20230421-00000660,tangerang_city,female,organic,2023-04-21,2025-10-26
 20230421-00000661,east_jakarta,male,organic,2023-04-21,2025-11-14
 20230422-00000662,west_jakarta,female,paid,2023-04-22,2026-11-01
@@ -695,7 +695,7 @@ user_id,city,gender,acquisition_channel,registered_date,last_active_date
 20230428-00000694,south_jakarta,male,organic,2023-04-28,2024-11-26
 20230429-00000695,south_tangerang,female,organic,2023-04-29,2026-12-02
 20230429-00000696,central_jakarta,female,paid,2023-04-29,2023-11-04
-20230429-00000697,west_jakarta,male,organic,2023-04-29,2026-12-07
+20230429-00000697,west_jakarta,male,organic,2023-04-29,2026-12-09
 20230429-00000698,east_jakarta,female,paid,2023-04-29,2026-11-14
 20230429-00000699,east_jakarta,male,paid,2023-04-29,2026-11-15
 20230430-00000700,west_jakarta,female,organic,2023-04-30,2026-11-26
@@ -715,7 +715,7 @@ user_id,city,gender,acquisition_channel,registered_date,last_active_date
 20230501-00000714,north_jakarta,female,organic,2023-05-01,2026-07-04
 20230501-00000715,south_jakarta,male,paid,2023-05-01,2026-12-04
 20230501-00000716,south_jakarta,female,paid,2023-05-01,2025-03-08
-20230502-00000717,central_jakarta,female,organic,2023-05-02,2026-12-04
+20230502-00000717,central_jakarta,female,organic,2023-05-02,2026-12-09
 20230502-00000718,east_jakarta,female,organic,2023-05-02,2026-12-02
 20230502-00000719,central_jakarta,female,organic,2023-05-02,2026-10-19
 20230502-00000720,west_jakarta,male,paid,2023-05-02,2024-10-06
@@ -825,7 +825,7 @@ user_id,city,gender,acquisition_channel,registered_date,last_active_date
 20230520-00000824,west_jakarta,male,organic,2023-05-20,2026-11-29
 20230520-00000825,east_jakarta,male,paid,2023-05-20,2025-02-08
 20230520-00000826,central_jakarta,female,paid,2023-05-20,2023-09-23
-20230521-00000827,west_jakarta,male,paid,2023-05-21,2026-11-25
+20230521-00000827,west_jakarta,male,paid,2023-05-21,2026-12-09
 20230521-00000828,east_jakarta,male,paid,2023-05-21,2026-11-17
 20230521-00000829,west_jakarta,female,organic,2023-05-21,2025-11-29
 20230521-00000830,central_jakarta,male,organic,2023-05-21,2026-12-06
@@ -839,7 +839,7 @@ user_id,city,gender,acquisition_channel,registered_date,last_active_date
 20230524-00000838,central_jakarta,female,organic,2023-05-24,2023-12-10
 20230524-00000839,south_jakarta,female,paid,2023-05-24,2026-08-05
 20230524-00000840,east_jakarta,female,paid,2023-05-24,2024-07-21
-20230525-00000841,east_jakarta,male,paid,2023-05-25,2026-11-21
+20230525-00000841,east_jakarta,male,paid,2023-05-25,2026-12-09
 20230525-00000842,central_jakarta,male,paid,2023-05-25,2025-12-14
 20230525-00000843,south_jakarta,female,organic,2023-05-25,2026-12-06
 20230525-00000844,south_jakarta,male,organic,2023-05-25,2024-03-30
@@ -897,7 +897,7 @@ user_id,city,gender,acquisition_channel,registered_date,last_active_date
 20230604-00000896,east_jakarta,female,paid,2023-06-04,2025-01-10
 20230604-00000897,south_jakarta,female,paid,2023-06-04,2026-04-15
 20230604-00000898,south_jakarta,female,paid,2023-06-04,2025-02-22
-20230604-00000899,south_tangerang,male,organic,2023-06-04,2026-12-05
+20230604-00000899,south_tangerang,male,organic,2023-06-04,2026-12-09
 20230604-00000900,south_jakarta,male,organic,2023-06-04,2026-11-28
 20230605-00000901,east_jakarta,female,organic,2023-06-05,2026-06-13
 20230605-00000902,west_jakarta,male,paid,2023-06-05,2026-02-15
@@ -908,7 +908,7 @@ user_id,city,gender,acquisition_channel,registered_date,last_active_date
 20230605-00000907,central_jakarta,female,paid,2023-06-05,2023-12-21
 20230605-00000908,east_jakarta,male,organic,2023-06-05,2026-09-26
 20230605-00000909,central_jakarta,male,paid,2023-06-05,2026-09-06
-20230605-00000910,central_jakarta,female,paid,2023-06-05,2026-11-01
+20230605-00000910,central_jakarta,female,paid,2023-06-05,2026-12-09
 20230606-00000911,tangerang_city,male,organic,2023-06-06,2025-12-23
 20230606-00000912,east_jakarta,female,organic,2023-06-06,2026-11-25
 20230606-00000913,central_jakarta,male,organic,2023-06-06,2026-05-03
@@ -964,7 +964,7 @@ user_id,city,gender,acquisition_channel,registered_date,last_active_date
 20230616-00000963,south_tangerang,female,organic,2023-06-16,2023-06-17
 20230616-00000964,central_jakarta,male,organic,2023-06-16,2026-12-06
 20230617-00000965,west_jakarta,male,organic,2023-06-17,2026-12-05
-20230617-00000966,south_jakarta,female,organic,2023-06-17,2026-08-23
+20230617-00000966,south_jakarta,female,organic,2023-06-17,2026-12-09
 20230617-00000967,west_jakarta,male,paid,2023-06-17,2026-05-23
 20230617-00000968,east_jakarta,female,paid,2023-06-17,2026-02-17
 20230617-00000969,north_jakarta,male,paid,2023-06-17,2025-09-15
@@ -995,7 +995,7 @@ user_id,city,gender,acquisition_channel,registered_date,last_active_date
 20230621-00000994,south_jakarta,female,organic,2023-06-21,2026-09-12
 20230622-00000995,tangerang_city,male,organic,2023-06-22,2026-12-05
 20230622-00000996,west_jakarta,male,organic,2023-06-22,2024-01-07
-20230622-00000997,east_jakarta,female,organic,2023-06-22,2026-10-17
+20230622-00000997,east_jakarta,female,organic,2023-06-22,2026-12-09
 20230622-00000998,tangerang_city,female,organic,2023-06-22,2026-05-09
 20230622-00000999,south_tangerang,male,paid,2023-06-22,2023-08-30
 20230623-00001000,south_jakarta,female,paid,2023-06-23,2026-12-05
@@ -1128,7 +1128,7 @@ user_id,city,gender,acquisition_channel,registered_date,last_active_date
 20230718-00001127,south_tangerang,male,organic,2023-07-18,2024-08-11
 20230719-00001128,west_jakarta,female,organic,2023-07-19,2025-11-16
 20230719-00001129,south_jakarta,female,organic,2023-07-19,2026-12-04
-20230720-00001130,tangerang_city,female,paid,2023-07-20,2026-12-05
+20230720-00001130,tangerang_city,female,paid,2023-07-20,2026-12-09
 20230720-00001131,north_jakarta,female,paid,2023-07-20,2026-03-26
 20230720-00001132,east_jakarta,male,organic,2023-07-20,2026-12-04
 20230720-00001133,south_jakarta,male,paid,2023-07-20,2026-08-25
@@ -1201,7 +1201,7 @@ user_id,city,gender,acquisition_channel,registered_date,last_active_date
 20230802-00001200,tangerang_city,male,paid,2023-08-02,2023-08-24
 20230802-00001201,west_jakarta,female,organic,2023-08-02,2023-11-26
 20230803-00001202,central_jakarta,male,paid,2023-08-03,2024-09-12
-20230803-00001203,south_jakarta,male,paid,2023-08-03,2026-12-08
+20230803-00001203,south_jakarta,male,paid,2023-08-03,2026-12-09
 20230803-00001204,south_jakarta,female,paid,2023-08-03,2026-03-19
 20230803-00001205,west_jakarta,female,paid,2023-08-03,2024-06-05
 20230803-00001206,east_jakarta,male,paid,2023-08-03,2026-08-01
@@ -1252,7 +1252,7 @@ user_id,city,gender,acquisition_channel,registered_date,last_active_date
 20230810-00001251,south_tangerang,female,organic,2023-08-10,2025-10-26
 20230810-00001252,north_jakarta,female,organic,2023-08-10,2026-12-04
 20230810-00001253,west_jakarta,female,organic,2023-08-10,2023-12-19
-20230811-00001254,tangerang_city,female,organic,2023-08-11,2026-12-07
+20230811-00001254,tangerang_city,female,organic,2023-08-11,2026-12-09
 20230811-00001255,tangerang_city,male,organic,2023-08-11,2024-04-02
 20230811-00001256,south_jakarta,female,organic,2023-08-11,2026-12-08
 20230812-00001257,central_jakarta,male,organic,2023-08-12,2024-05-09
@@ -1309,7 +1309,7 @@ user_id,city,gender,acquisition_channel,registered_date,last_active_date
 20230820-00001308,south_jakarta,male,organic,2023-08-20,2025-11-01
 20230820-00001309,central_jakarta,male,organic,2023-08-20,2025-01-14
 20230820-00001310,north_jakarta,female,organic,2023-08-20,2026-12-01
-20230820-00001311,south_jakarta,female,organic,2023-08-20,2026-02-18
+20230820-00001311,south_jakarta,female,organic,2023-08-20,2026-12-09
 20230820-00001312,north_jakarta,female,organic,2023-08-20,2026-12-06
 20230820-00001313,south_jakarta,female,organic,2023-08-20,2025-08-09
 20230820-00001314,central_jakarta,female,organic,2023-08-20,2025-11-30
@@ -1335,7 +1335,7 @@ user_id,city,gender,acquisition_channel,registered_date,last_active_date
 20230823-00001334,tangerang_city,male,organic,2023-08-23,2025-08-15
 20230823-00001335,west_jakarta,male,paid,2023-08-23,2025-07-20
 20230823-00001336,north_jakarta,female,paid,2023-08-23,2026-01-28
-20230823-00001337,east_jakarta,male,organic,2023-08-23,2026-12-05
+20230823-00001337,east_jakarta,male,organic,2023-08-23,2026-12-09
 20230823-00001338,tangerang_city,female,paid,2023-08-23,2025-12-31
 20230823-00001339,central_jakarta,male,organic,2023-08-23,2026-11-29
 20230823-00001340,north_jakarta,male,organic,2023-08-23,2026-12-05
@@ -1375,7 +1375,7 @@ user_id,city,gender,acquisition_channel,registered_date,last_active_date
 20230828-00001374,east_jakarta,male,organic,2023-08-28,2024-03-09
 20230828-00001375,east_jakarta,male,organic,2023-08-28,2025-12-13
 20230828-00001376,south_tangerang,female,paid,2023-08-28,2026-11-03
-20230828-00001377,east_jakarta,male,paid,2023-08-28,2026-11-29
+20230828-00001377,east_jakarta,male,paid,2023-08-28,2026-12-09
 20230828-00001378,east_jakarta,female,paid,2023-08-28,2024-06-26
 20230828-00001379,south_tangerang,female,paid,2023-08-28,2026-08-02
 20230828-00001380,south_jakarta,male,paid,2023-08-28,2025-01-23
@@ -1415,7 +1415,7 @@ user_id,city,gender,acquisition_channel,registered_date,last_active_date
 20230905-00001414,east_jakarta,female,paid,2023-09-05,2026-07-05
 20230905-00001415,central_jakarta,male,organic,2023-09-05,2026-12-04
 20230905-00001416,south_jakarta,female,organic,2023-09-05,2026-11-26
-20230905-00001417,south_jakarta,male,organic,2023-09-05,2026-12-06
+20230905-00001417,south_jakarta,male,organic,2023-09-05,2026-12-09
 20230906-00001418,south_tangerang,male,organic,2023-09-06,2026-11-26
 20230906-00001419,south_jakarta,male,organic,2023-09-06,2025-05-09
 20230906-00001420,tangerang_city,male,paid,2023-09-06,2026-09-05
@@ -1499,11 +1499,11 @@ user_id,city,gender,acquisition_channel,registered_date,last_active_date
 20230921-00001498,tangerang_city,female,organic,2023-09-21,2026-12-04
 20230922-00001499,west_jakarta,female,organic,2023-09-22,2026-12-05
 20230922-00001500,tangerang_city,male,organic,2023-09-22,2026-03-08
-20230922-00001501,south_jakarta,male,organic,2023-09-22,2026-12-04
+20230922-00001501,south_jakarta,male,organic,2023-09-22,2026-12-09
 20230923-00001502,south_jakarta,female,organic,2023-09-23,2025-09-13
 20230923-00001503,south_jakarta,female,paid,2023-09-23,2024-05-03
 20230923-00001504,west_jakarta,female,organic,2023-09-23,2023-12-21
-20230923-00001505,west_jakarta,female,paid,2023-09-23,2026-12-08
+20230923-00001505,west_jakarta,female,paid,2023-09-23,2026-12-09
 20230923-00001506,south_jakarta,male,paid,2023-09-23,2026-12-01
 20230923-00001507,central_jakarta,male,organic,2023-09-23,2026-11-21
 20230923-00001508,south_jakarta,female,paid,2023-09-23,2024-08-08
@@ -1531,7 +1531,7 @@ user_id,city,gender,acquisition_channel,registered_date,last_active_date
 20230927-00001530,south_tangerang,female,paid,2023-09-27,2026-11-30
 20230927-00001531,south_jakarta,male,paid,2023-09-27,2026-06-06
 20230927-00001532,central_jakarta,male,organic,2023-09-27,2026-12-06
-20230928-00001533,south_tangerang,female,paid,2023-09-28,2026-11-28
+20230928-00001533,south_tangerang,female,paid,2023-09-28,2026-12-09
 20230928-00001534,tangerang_city,female,paid,2023-09-28,2026-04-22
 20230928-00001535,south_jakarta,female,paid,2023-09-28,2026-04-10
 20230928-00001536,east_jakarta,female,organic,2023-09-28,2024-01-26
@@ -1644,11 +1644,11 @@ user_id,city,gender,acquisition_channel,registered_date,last_active_date
 20231016-00001643,south_tangerang,female,organic,2023-10-16,2026-11-30
 20231016-00001644,south_jakarta,male,organic,2023-10-16,2026-04-05
 20231016-00001645,tangerang_city,male,paid,2023-10-16,2023-11-18
-20231017-00001646,south_jakarta,male,organic,2023-10-17,2026-11-14
+20231017-00001646,south_jakarta,male,organic,2023-10-17,2026-12-09
 20231017-00001647,central_jakarta,female,paid,2023-10-17,2026-11-25
 20231017-00001648,south_jakarta,female,paid,2023-10-17,2026-08-30
 20231017-00001649,south_tangerang,female,organic,2023-10-17,2026-12-06
-20231017-00001650,south_jakarta,female,paid,2023-10-17,2026-12-05
+20231017-00001650,south_jakarta,female,paid,2023-10-17,2026-12-09
 20231017-00001651,central_jakarta,male,organic,2023-10-17,2026-06-03
 20231017-00001652,north_jakarta,female,paid,2023-10-17,2023-10-18
 20231017-00001653,central_jakarta,female,organic,2023-10-17,2026-03-21
@@ -1711,7 +1711,7 @@ user_id,city,gender,acquisition_channel,registered_date,last_active_date
 20231030-00001710,north_jakarta,female,organic,2023-10-30,2026-12-08
 20231030-00001711,west_jakarta,male,paid,2023-10-30,2026-06-28
 20231031-00001712,central_jakarta,male,organic,2023-10-31,2026-12-02
-20231031-00001713,east_jakarta,female,paid,2023-10-31,2026-11-29
+20231031-00001713,east_jakarta,female,paid,2023-10-31,2026-12-09
 20231031-00001714,south_jakarta,male,paid,2023-10-31,2024-12-21
 20231031-00001715,east_jakarta,male,organic,2023-10-31,2026-11-28
 20231031-00001716,tangerang_city,female,paid,2023-10-31,2026-11-23
@@ -1740,7 +1740,7 @@ user_id,city,gender,acquisition_channel,registered_date,last_active_date
 20231107-00001739,central_jakarta,female,organic,2023-11-07,2026-04-11
 20231107-00001740,central_jakarta,male,paid,2023-11-07,2024-06-11
 20231107-00001741,east_jakarta,female,paid,2023-11-07,2026-11-28
-20231107-00001742,east_jakarta,male,paid,2023-11-07,2026-12-08
+20231107-00001742,east_jakarta,male,paid,2023-11-07,2026-12-09
 20231108-00001743,west_jakarta,male,organic,2023-11-08,2025-12-17
 20231108-00001744,tangerang_city,male,organic,2023-11-08,2024-11-23
 20231108-00001745,west_jakarta,male,organic,2023-11-08,2026-12-02
@@ -1749,7 +1749,7 @@ user_id,city,gender,acquisition_channel,registered_date,last_active_date
 20231109-00001748,south_jakarta,female,organic,2023-11-09,2024-08-30
 20231109-00001749,east_jakarta,male,organic,2023-11-09,2024-01-06
 20231109-00001750,west_jakarta,female,organic,2023-11-09,2026-11-01
-20231109-00001751,east_jakarta,female,organic,2023-11-09,2026-12-06
+20231109-00001751,east_jakarta,female,organic,2023-11-09,2026-12-09
 20231110-00001752,tangerang_city,male,organic,2023-11-10,2024-11-01
 20231110-00001753,east_jakarta,female,organic,2023-11-10,2025-08-22
 20231110-00001754,east_jakarta,male,paid,2023-11-10,2026-12-03
@@ -1760,7 +1760,7 @@ user_id,city,gender,acquisition_channel,registered_date,last_active_date
 20231110-00001759,west_jakarta,female,organic,2023-11-10,2026-11-29
 20231111-00001760,east_jakarta,male,organic,2023-11-11,2026-11-13
 20231111-00001761,south_jakarta,male,organic,2023-11-11,2026-12-05
-20231111-00001762,south_jakarta,female,paid,2023-11-11,2026-12-02
+20231111-00001762,south_jakarta,female,paid,2023-11-11,2026-12-09
 20231111-00001763,east_jakarta,male,organic,2023-11-11,2026-09-06
 20231111-00001764,west_jakarta,female,organic,2023-11-11,2024-11-10
 20231111-00001765,central_jakarta,male,organic,2023-11-11,2026-09-27
@@ -1770,7 +1770,7 @@ user_id,city,gender,acquisition_channel,registered_date,last_active_date
 20231112-00001769,south_jakarta,male,organic,2023-11-12,2026-11-29
 20231112-00001770,west_jakarta,female,paid,2023-11-12,2024-05-19
 20231112-00001771,west_jakarta,female,organic,2023-11-12,2026-12-05
-20231112-00001772,tangerang_city,female,paid,2023-11-12,2026-12-06
+20231112-00001772,tangerang_city,female,paid,2023-11-12,2026-12-09
 20231113-00001773,west_jakarta,female,paid,2023-11-13,2024-03-10
 20231113-00001774,east_jakarta,male,paid,2023-11-13,2026-11-12
 20231113-00001775,south_jakarta,female,paid,2023-11-13,2025-09-29
@@ -1820,7 +1820,7 @@ user_id,city,gender,acquisition_channel,registered_date,last_active_date
 20231123-00001819,east_jakarta,female,organic,2023-11-23,2024-12-27
 20231123-00001820,south_tangerang,male,organic,2023-11-23,2025-09-15
 20231123-00001821,north_jakarta,female,organic,2023-11-23,2026-09-23
-20231123-00001822,central_jakarta,female,organic,2023-11-23,2026-10-18
+20231123-00001822,central_jakarta,female,organic,2023-11-23,2026-12-09
 20231123-00001823,south_jakarta,female,organic,2023-11-23,2026-11-30
 20231123-00001824,west_jakarta,female,organic,2023-11-23,2026-11-27
 20231123-00001825,west_jakarta,female,paid,2023-11-23,2026-12-07
@@ -1828,7 +1828,7 @@ user_id,city,gender,acquisition_channel,registered_date,last_active_date
 20231124-00001827,central_jakarta,male,organic,2023-11-24,2025-09-06
 20231124-00001828,west_jakarta,male,organic,2023-11-24,2026-11-28
 20231124-00001829,south_jakarta,male,organic,2023-11-24,2026-10-10
-20231125-00001830,south_jakarta,female,organic,2023-11-25,2025-11-16
+20231125-00001830,south_jakarta,female,organic,2023-11-25,2026-12-09
 20231125-00001831,east_jakarta,female,paid,2023-11-25,2026-12-05
 20231125-00001832,east_jakarta,female,paid,2023-11-25,2026-11-29
 20231125-00001833,central_jakarta,male,organic,2023-11-25,2026-11-22
@@ -1867,7 +1867,7 @@ user_id,city,gender,acquisition_channel,registered_date,last_active_date
 20231202-00001866,west_jakarta,female,organic,2023-12-02,2026-12-05
 20231202-00001867,south_jakarta,male,paid,2023-12-02,2026-12-08
 20231202-00001868,south_tangerang,male,organic,2023-12-02,2026-12-05
-20231202-00001869,south_jakarta,male,paid,2023-12-02,2026-10-22
+20231202-00001869,south_jakarta,male,paid,2023-12-02,2026-12-09
 20231202-00001870,tangerang_city,female,paid,2023-12-02,2024-01-10
 20231203-00001871,south_jakarta,female,paid,2023-12-03,2026-11-20
 20231203-00001872,central_jakarta,female,organic,2023-12-03,2025-12-15
@@ -1938,8 +1938,8 @@ user_id,city,gender,acquisition_channel,registered_date,last_active_date
 20231218-00001937,east_jakarta,male,organic,2023-12-18,2026-11-07
 20231218-00001938,north_jakarta,male,paid,2023-12-18,2024-01-08
 20231219-00001939,west_jakarta,female,organic,2023-12-19,2024-03-14
-20231219-00001940,south_jakarta,female,paid,2023-12-19,2026-11-26
-20231219-00001941,west_jakarta,female,paid,2023-12-19,2026-11-23
+20231219-00001940,south_jakarta,female,paid,2023-12-19,2026-12-09
+20231219-00001941,west_jakarta,female,paid,2023-12-19,2026-12-09
 20231219-00001942,central_jakarta,male,paid,2023-12-19,2026-12-08
 20231219-00001943,tangerang_city,female,paid,2023-12-19,2024-04-16
 20231220-00001944,south_jakarta,female,organic,2023-12-20,2026-02-24
@@ -1978,12 +1978,12 @@ user_id,city,gender,acquisition_channel,registered_date,last_active_date
 20231229-00001977,north_jakarta,male,organic,2023-12-29,2026-12-05
 20231229-00001978,tangerang_city,female,paid,2023-12-29,2026-11-16
 20231230-00001979,east_jakarta,male,organic,2023-12-30,2026-12-05
-20231230-00001980,tangerang_city,female,organic,2023-12-30,2026-10-02
+20231230-00001980,tangerang_city,female,organic,2023-12-30,2026-12-09
 20231230-00001981,central_jakarta,female,paid,2023-12-30,2026-05-26
 20231230-00001982,east_jakarta,female,organic,2023-12-30,2026-12-05
 20231230-00001983,tangerang_city,male,organic,2023-12-30,2024-10-01
 20231230-00001984,west_jakarta,female,organic,2023-12-30,2026-11-21
-20231230-00001985,north_jakarta,female,organic,2023-12-30,2026-12-02
+20231230-00001985,north_jakarta,female,organic,2023-12-30,2026-12-09
 20231230-00001986,west_jakarta,male,paid,2023-12-30,2026-11-14
 20231230-00001987,west_jakarta,male,organic,2023-12-30,2024-05-25
 20231230-00001988,east_jakarta,female,organic,2023-12-30,2026-10-17
@@ -2011,7 +2011,7 @@ user_id,city,gender,acquisition_channel,registered_date,last_active_date
 20240112-00002010,west_jakarta,female,organic,2024-01-12,2025-12-23
 20240113-00002011,south_jakarta,male,organic,2024-01-13,2025-12-02
 20240114-00002012,west_jakarta,male,organic,2024-01-14,2025-04-26
-20240115-00002013,east_jakarta,male,organic,2024-01-15,2026-12-01
+20240115-00002013,east_jakarta,male,organic,2024-01-15,2026-12-09
 20240115-00002014,west_jakarta,male,paid,2024-01-15,2026-12-06
 20240117-00002015,tangerang_city,male,paid,2024-01-17,2026-09-05
 20240118-00002016,east_jakarta,male,organic,2024-01-18,2026-05-23
@@ -2026,7 +2026,7 @@ user_id,city,gender,acquisition_channel,registered_date,last_active_date
 20240124-00002025,south_jakarta,male,paid,2024-01-24,2024-01-24
 20240124-00002026,tangerang_city,male,paid,2024-01-24,2026-11-30
 20240126-00002027,central_jakarta,male,organic,2024-01-26,2025-10-05
-20240126-00002028,west_jakarta,male,paid,2024-01-26,2026-12-06
+20240126-00002028,west_jakarta,male,paid,2024-01-26,2026-12-09
 20240127-00002029,south_tangerang,male,paid,2024-01-27,2026-11-03
 20240127-00002030,south_jakarta,female,paid,2024-01-27,2026-11-26
 20240128-00002031,west_jakarta,female,paid,2024-01-28,2026-03-19
@@ -2049,7 +2049,7 @@ user_id,city,gender,acquisition_channel,registered_date,last_active_date
 20240208-00002048,central_jakarta,female,organic,2024-02-08,2026-11-21
 20240209-00002049,west_jakarta,female,paid,2024-02-09,2026-10-23
 20240209-00002050,south_jakarta,male,organic,2024-02-09,2026-12-05
-20240210-00002051,tangerang_city,female,organic,2024-02-10,2026-12-05
+20240210-00002051,tangerang_city,female,organic,2024-02-10,2026-12-09
 20240211-00002052,south_jakarta,male,paid,2024-02-11,2024-02-26
 20240213-00002053,central_jakarta,male,paid,2024-02-13,2026-12-04
 20240213-00002054,east_jakarta,male,paid,2024-02-13,2026-12-07
@@ -2058,7 +2058,7 @@ user_id,city,gender,acquisition_channel,registered_date,last_active_date
 20240216-00002057,south_jakarta,female,paid,2024-02-16,2025-07-12
 20240216-00002058,south_tangerang,male,organic,2024-02-16,2026-12-08
 20240216-00002059,central_jakarta,female,paid,2024-02-16,2026-12-08
-20240216-00002060,east_jakarta,female,paid,2024-02-16,2026-12-05
+20240216-00002060,east_jakarta,female,paid,2024-02-16,2026-12-09
 20240217-00002061,south_jakarta,female,paid,2024-02-17,2024-04-28
 20240218-00002062,west_jakarta,male,organic,2024-02-18,2026-08-12
 20240218-00002063,tangerang_city,female,organic,2024-02-18,2024-03-18
@@ -2091,7 +2091,7 @@ user_id,city,gender,acquisition_channel,registered_date,last_active_date
 20240302-00002090,tangerang_city,male,paid,2024-03-02,2025-12-02
 20240303-00002091,south_jakarta,male,organic,2024-03-03,2025-12-08
 20240303-00002092,tangerang_city,female,organic,2024-03-03,2026-11-03
-20240303-00002093,west_jakarta,male,paid,2024-03-03,2026-10-04
+20240303-00002093,west_jakarta,male,paid,2024-03-03,2026-12-09
 20240304-00002094,west_jakarta,female,organic,2024-03-04,2026-12-04
 20240305-00002095,east_jakarta,female,organic,2024-03-05,2026-12-05
 20240306-00002096,north_jakarta,female,paid,2024-03-06,2026-03-07
@@ -2117,7 +2117,7 @@ user_id,city,gender,acquisition_channel,registered_date,last_active_date
 20240318-00002116,north_jakarta,male,organic,2024-03-18,2026-12-05
 20240319-00002117,south_jakarta,female,organic,2024-03-19,2026-12-06
 20240319-00002118,north_jakarta,male,organic,2024-03-19,2026-11-22
-20240319-00002119,central_jakarta,female,organic,2024-03-19,2026-12-05
+20240319-00002119,central_jakarta,female,organic,2024-03-19,2026-12-09
 20240320-00002120,west_jakarta,female,organic,2024-03-20,2026-03-17
 20240320-00002121,central_jakarta,female,organic,2024-03-20,2026-11-22
 20240320-00002122,tangerang_city,female,organic,2024-03-20,2026-09-27
@@ -2128,7 +2128,7 @@ user_id,city,gender,acquisition_channel,registered_date,last_active_date
 20240322-00002127,central_jakarta,female,paid,2024-03-22,2026-12-06
 20240322-00002128,central_jakarta,male,organic,2024-03-22,2026-11-17
 20240323-00002129,central_jakarta,male,paid,2024-03-23,2026-12-06
-20240323-00002130,south_jakarta,male,organic,2024-03-23,2026-12-02
+20240323-00002130,south_jakarta,male,organic,2024-03-23,2026-12-09
 20240323-00002131,central_jakarta,female,paid,2024-03-23,2026-09-10
 20240323-00002132,west_jakarta,male,organic,2024-03-23,2026-08-15
 20240324-00002133,south_jakarta,male,paid,2024-03-24,2026-11-25
@@ -2163,9 +2163,9 @@ user_id,city,gender,acquisition_channel,registered_date,last_active_date
 20240409-00002162,east_jakarta,male,organic,2024-04-09,2026-11-07
 20240410-00002163,central_jakarta,male,paid,2024-04-10,2024-07-19
 20240411-00002164,south_jakarta,male,organic,2024-04-11,2026-12-05
-20240411-00002165,south_jakarta,male,organic,2024-04-11,2026-12-07
+20240411-00002165,south_jakarta,male,organic,2024-04-11,2026-12-09
 20240413-00002166,west_jakarta,female,organic,2024-04-13,2026-12-06
-20240413-00002167,south_tangerang,male,paid,2024-04-13,2026-12-07
+20240413-00002167,south_tangerang,male,paid,2024-04-13,2026-12-09
 20240413-00002168,tangerang_city,female,organic,2024-04-13,2024-12-07
 20240413-00002169,tangerang_city,female,paid,2024-04-13,2026-09-19
 20240413-00002170,south_tangerang,male,organic,2024-04-13,2026-12-04
@@ -2189,7 +2189,7 @@ user_id,city,gender,acquisition_channel,registered_date,last_active_date
 20240427-00002188,east_jakarta,male,organic,2024-04-27,2026-09-01
 20240427-00002189,south_jakarta,female,organic,2024-04-27,2026-07-11
 20240427-00002190,central_jakarta,female,paid,2024-04-27,2024-12-06
-20240427-00002191,west_jakarta,female,paid,2024-04-27,2026-12-05
+20240427-00002191,west_jakarta,female,paid,2024-04-27,2026-12-09
 20240428-00002192,north_jakarta,female,paid,2024-04-28,2026-12-05
 20240428-00002193,east_jakarta,male,organic,2024-04-28,2026-12-05
 20240428-00002194,south_tangerang,female,paid,2024-04-28,2025-01-18
@@ -2224,7 +2224,7 @@ user_id,city,gender,acquisition_channel,registered_date,last_active_date
 20240524-00002223,central_jakarta,female,paid,2024-05-24,2025-09-21
 20240525-00002224,north_jakarta,male,organic,2024-05-25,2026-11-08
 20240525-00002225,south_jakarta,female,organic,2024-05-25,2026-12-08
-20240526-00002226,south_jakarta,male,organic,2024-05-26,2026-12-04
+20240526-00002226,south_jakarta,male,organic,2024-05-26,2026-12-09
 20240527-00002227,west_jakarta,male,organic,2024-05-27,2024-12-24
 20240527-00002228,west_jakarta,male,organic,2024-05-27,2026-03-30
 20240527-00002229,tangerang_city,female,paid,2024-05-27,2026-09-26
@@ -2266,7 +2266,7 @@ user_id,city,gender,acquisition_channel,registered_date,last_active_date
 20240623-00002265,south_jakarta,female,paid,2024-06-23,2026-10-23
 20240623-00002266,central_jakarta,male,organic,2024-06-23,2024-09-26
 20240623-00002267,east_jakarta,female,organic,2024-06-23,2025-06-15
-20240624-00002268,west_jakarta,male,organic,2024-06-24,2026-10-31
+20240624-00002268,west_jakarta,male,organic,2024-06-24,2026-12-09
 20240625-00002269,central_jakarta,male,organic,2024-06-25,2025-08-09
 20240625-00002270,central_jakarta,male,paid,2024-06-25,2026-11-28
 20240626-00002271,west_jakarta,male,paid,2024-06-26,2026-10-15
@@ -2340,7 +2340,7 @@ user_id,city,gender,acquisition_channel,registered_date,last_active_date
 20240812-00002339,south_jakarta,male,organic,2024-08-12,2026-12-04
 20240812-00002340,south_jakarta,male,organic,2024-08-12,2024-11-03
 20240812-00002341,east_jakarta,male,paid,2024-08-12,2026-12-06
-20240812-00002342,west_jakarta,female,organic,2024-08-12,2026-11-22
+20240812-00002342,west_jakarta,female,organic,2024-08-12,2026-12-09
 20240815-00002343,central_jakarta,female,organic,2024-08-15,2026-09-13
 20240818-00002344,tangerang_city,female,paid,2024-08-18,2026-12-06
 20240818-00002345,west_jakarta,male,paid,2024-08-18,2026-12-05
@@ -2406,7 +2406,7 @@ user_id,city,gender,acquisition_channel,registered_date,last_active_date
 20240929-00002405,east_jakarta,female,organic,2024-09-29,2026-12-07
 20240929-00002406,west_jakarta,female,organic,2024-09-29,2026-11-27
 20240929-00002407,west_jakarta,male,organic,2024-09-29,2024-11-10
-20240930-00002408,south_jakarta,female,organic,2024-09-30,2026-12-06
+20240930-00002408,south_jakarta,female,organic,2024-09-30,2026-12-09
 20240930-00002409,central_jakarta,female,organic,2024-09-30,2026-07-07
 20241001-00002410,south_jakarta,male,organic,2024-10-01,2025-01-13
 20241001-00002411,south_jakarta,male,organic,2024-10-01,2026-11-20
@@ -2468,7 +2468,7 @@ user_id,city,gender,acquisition_channel,registered_date,last_active_date
 20241109-00002467,south_jakarta,female,organic,2024-11-09,2025-09-21
 20241112-00002468,tangerang_city,female,organic,2024-11-12,2026-12-06
 20241112-00002469,south_jakarta,female,organic,2024-11-12,2025-08-16
-20241112-00002470,north_jakarta,female,paid,2024-11-12,2026-12-06
+20241112-00002470,north_jakarta,female,paid,2024-11-12,2026-12-09
 20241114-00002471,south_jakarta,female,organic,2024-11-14,2025-05-08
 20241114-00002472,east_jakarta,male,organic,2024-11-14,2026-10-20
 20241116-00002473,south_jakarta,female,organic,2024-11-16,2026-12-06
@@ -2530,7 +2530,7 @@ user_id,city,gender,acquisition_channel,registered_date,last_active_date
 20250102-00002529,tangerang_city,male,paid,2025-01-02,2025-01-18
 20250102-00002530,central_jakarta,male,paid,2025-01-02,2026-12-04
 20250103-00002531,south_jakarta,male,paid,2025-01-03,2025-04-13
-20250103-00002532,north_jakarta,male,organic,2025-01-03,2026-12-07
+20250103-00002532,north_jakarta,male,organic,2025-01-03,2026-12-09
 20250103-00002533,east_jakarta,female,organic,2025-01-03,2026-12-06
 20250103-00002534,west_jakarta,female,organic,2025-01-03,2026-12-05
 20250104-00002535,south_tangerang,female,organic,2025-01-04,2026-12-06
@@ -2570,7 +2570,7 @@ user_id,city,gender,acquisition_channel,registered_date,last_active_date
 20250118-00002569,central_jakarta,male,organic,2025-01-18,2026-11-29
 20250118-00002570,west_jakarta,female,organic,2025-01-18,2026-02-27
 20250118-00002571,central_jakarta,female,organic,2025-01-18,2026-12-05
-20250118-00002572,east_jakarta,female,organic,2025-01-18,2026-11-22
+20250118-00002572,east_jakarta,female,organic,2025-01-18,2026-12-09
 20250119-00002573,east_jakarta,male,organic,2025-01-19,2026-12-04
 20250119-00002574,tangerang_city,female,organic,2025-01-19,2026-11-29
 20250121-00002575,west_jakarta,female,paid,2025-01-21,2026-07-23
@@ -2578,10 +2578,10 @@ user_id,city,gender,acquisition_channel,registered_date,last_active_date
 20250123-00002577,south_tangerang,female,organic,2025-01-23,2026-01-09
 20250124-00002578,south_jakarta,female,paid,2025-01-24,2025-01-24
 20250125-00002579,south_tangerang,female,paid,2025-01-25,2026-12-07
-20250126-00002580,south_jakarta,female,organic,2025-01-26,2026-12-06
+20250126-00002580,south_jakarta,female,organic,2025-01-26,2026-12-09
 20250126-00002581,west_jakarta,female,organic,2025-01-26,2026-01-10
 20250126-00002582,north_jakarta,male,paid,2025-01-26,2025-11-19
-20250127-00002583,central_jakarta,female,paid,2025-01-27,2026-11-22
+20250127-00002583,central_jakarta,female,paid,2025-01-27,2026-12-09
 20250127-00002584,south_jakarta,male,paid,2025-01-27,2026-03-28
 20250128-00002585,west_jakarta,male,paid,2025-01-28,2026-01-11
 20250128-00002586,south_tangerang,male,organic,2025-01-28,2026-03-15
@@ -2639,7 +2639,7 @@ user_id,city,gender,acquisition_channel,registered_date,last_active_date
 20250219-00002638,south_jakarta,female,paid,2025-02-19,2026-06-19
 20250222-00002639,north_jakarta,male,organic,2025-02-22,2026-01-04
 20250222-00002640,south_jakarta,female,organic,2025-02-22,2025-09-27
-20250223-00002641,south_jakarta,male,paid,2025-02-23,2026-12-06
+20250223-00002641,south_jakarta,male,paid,2025-02-23,2026-12-09
 20250223-00002642,west_jakarta,male,organic,2025-02-23,2025-03-16
 20250223-00002643,central_jakarta,female,paid,2025-02-23,2025-08-30
 20250223-00002644,east_jakarta,female,organic,2025-02-23,2026-12-02
@@ -2689,7 +2689,7 @@ user_id,city,gender,acquisition_channel,registered_date,last_active_date
 20250318-00002688,west_jakarta,female,organic,2025-03-18,2026-12-05
 20250318-00002689,west_jakarta,female,organic,2025-03-18,2026-11-28
 20250318-00002690,tangerang_city,female,organic,2025-03-18,2026-11-18
-20250318-00002691,west_jakarta,male,paid,2025-03-18,2026-12-02
+20250318-00002691,west_jakarta,male,paid,2025-03-18,2026-12-09
 20250319-00002692,central_jakarta,male,paid,2025-03-19,2026-12-06
 20250320-00002693,central_jakarta,female,organic,2025-03-20,2026-09-07
 20250320-00002694,central_jakarta,female,organic,2025-03-20,2026-11-22
@@ -2717,7 +2717,7 @@ user_id,city,gender,acquisition_channel,registered_date,last_active_date
 20250329-00002716,central_jakarta,female,paid,2025-03-29,2026-11-07
 20250329-00002717,central_jakarta,male,organic,2025-03-29,2026-10-25
 20250330-00002718,south_tangerang,male,organic,2025-03-30,2026-06-19
-20250401-00002719,west_jakarta,male,organic,2025-04-01,2026-12-07
+20250401-00002719,west_jakarta,male,organic,2025-04-01,2026-12-09
 20250401-00002720,west_jakarta,male,organic,2025-04-01,2025-08-30
 20250401-00002721,south_jakarta,male,paid,2025-04-01,2026-12-04
 20250402-00002722,west_jakarta,male,organic,2025-04-02,2026-12-02
@@ -2801,7 +2801,7 @@ user_id,city,gender,acquisition_channel,registered_date,last_active_date
 20250503-00002800,central_jakarta,female,organic,2025-05-03,2026-09-05
 20250503-00002801,east_jakarta,female,organic,2025-05-03,2025-05-09
 20250503-00002802,central_jakarta,female,organic,2025-05-03,2026-11-28
-20250504-00002803,south_tangerang,male,paid,2025-05-04,2026-12-06
+20250504-00002803,south_tangerang,male,paid,2025-05-04,2026-12-09
 20250505-00002804,south_tangerang,female,organic,2025-05-05,2025-06-06
 20250506-00002805,central_jakarta,male,paid,2025-05-06,2026-01-10
 20250506-00002806,south_jakarta,female,organic,2025-05-06,2026-12-08
@@ -2811,7 +2811,7 @@ user_id,city,gender,acquisition_channel,registered_date,last_active_date
 20250506-00002810,central_jakarta,female,organic,2025-05-06,2026-10-29
 20250507-00002811,central_jakarta,female,organic,2025-05-07,2025-08-17
 20250507-00002812,north_jakarta,male,paid,2025-05-07,2026-06-08
-20250507-00002813,south_jakarta,male,organic,2025-05-07,2026-12-05
+20250507-00002813,south_jakarta,male,organic,2025-05-07,2026-12-09
 20250507-00002814,west_jakarta,male,paid,2025-05-07,2025-07-06
 20250508-00002815,tangerang_city,male,organic,2025-05-08,2026-12-08
 20250509-00002816,south_jakarta,male,organic,2025-05-09,2026-10-25
@@ -2845,7 +2845,7 @@ user_id,city,gender,acquisition_channel,registered_date,last_active_date
 20250520-00002844,south_tangerang,female,paid,2025-05-20,2025-11-23
 20250523-00002845,central_jakarta,female,organic,2025-05-23,2026-11-27
 20250523-00002846,tangerang_city,female,organic,2025-05-23,2026-03-08
-20250523-00002847,central_jakarta,female,paid,2025-05-23,2026-12-05
+20250523-00002847,central_jakarta,female,paid,2025-05-23,2026-12-09
 20250524-00002848,east_jakarta,female,organic,2025-05-24,2025-11-30
 20250524-00002849,west_jakarta,female,paid,2025-05-24,2026-11-15
 20250525-00002850,tangerang_city,female,paid,2025-05-25,2025-12-12
@@ -2919,7 +2919,7 @@ user_id,city,gender,acquisition_channel,registered_date,last_active_date
 20250614-00002918,south_jakarta,female,organic,2025-06-14,2025-08-09
 20250614-00002919,north_jakarta,male,organic,2025-06-14,2026-01-02
 20250614-00002920,tangerang_city,male,organic,2025-06-14,2025-09-01
-20250614-00002921,south_jakarta,female,paid,2025-06-14,2026-12-08
+20250614-00002921,south_jakarta,female,paid,2025-06-14,2026-12-09
 20250614-00002922,tangerang_city,female,paid,2025-06-14,2025-09-28
 20250614-00002923,north_jakarta,male,organic,2025-06-14,2026-11-13
 20250614-00002924,west_jakarta,female,organic,2025-06-14,2026-11-29
@@ -2964,7 +2964,7 @@ user_id,city,gender,acquisition_channel,registered_date,last_active_date
 20250629-00002963,west_jakarta,male,paid,2025-06-29,2026-11-29
 20250630-00002964,north_jakarta,female,paid,2025-06-30,2025-06-30
 20250630-00002965,south_tangerang,male,paid,2025-06-30,2026-06-04
-20250630-00002966,tangerang_city,female,organic,2025-06-30,2026-12-05
+20250630-00002966,tangerang_city,female,organic,2025-06-30,2026-12-09
 20250630-00002967,central_jakarta,female,paid,2025-06-30,2026-12-08
 20250701-00002968,west_jakarta,female,organic,2025-07-01,2026-12-06
 20250701-00002969,north_jakarta,male,organic,2025-07-01,2026-04-07
@@ -3009,7 +3009,7 @@ user_id,city,gender,acquisition_channel,registered_date,last_active_date
 20250713-00003008,north_jakarta,female,organic,2025-07-13,2025-12-29
 20250713-00003009,tangerang_city,female,organic,2025-07-13,2026-02-01
 20250714-00003010,central_jakarta,female,organic,2025-07-14,2026-12-05
-20250714-00003011,west_jakarta,female,paid,2025-07-14,2026-12-08
+20250714-00003011,west_jakarta,female,paid,2025-07-14,2026-12-09
 20250715-00003012,south_jakarta,female,organic,2025-07-15,2026-08-04
 20250715-00003013,tangerang_city,female,organic,2025-07-15,2026-08-21
 20250716-00003014,west_jakarta,male,organic,2025-07-16,2026-08-13
@@ -3170,7 +3170,7 @@ user_id,city,gender,acquisition_channel,registered_date,last_active_date
 20250915-00003169,south_jakarta,female,organic,2025-09-15,2025-11-15
 20250916-00003170,north_jakarta,male,organic,2025-09-16,2026-12-05
 20250916-00003171,east_jakarta,male,organic,2025-09-16,2026-11-16
-20250916-00003172,tangerang_city,male,paid,2025-09-16,2026-11-01
+20250916-00003172,tangerang_city,male,paid,2025-09-16,2026-12-09
 20250917-00003173,north_jakarta,female,paid,2025-09-17,2025-09-17
 20250918-00003174,central_jakarta,female,paid,2025-09-18,2026-11-29
 20250920-00003175,north_jakarta,male,organic,2025-09-20,2026-11-19
@@ -3178,12 +3178,12 @@ user_id,city,gender,acquisition_channel,registered_date,last_active_date
 20250920-00003177,north_jakarta,male,organic,2025-09-20,2026-12-06
 20250920-00003178,tangerang_city,female,organic,2025-09-20,2026-12-06
 20250920-00003179,tangerang_city,female,paid,2025-09-20,2026-03-07
-20250920-00003180,east_jakarta,male,organic,2025-09-20,2026-12-03
+20250920-00003180,east_jakarta,male,organic,2025-09-20,2026-12-09
 20250920-00003181,central_jakarta,male,organic,2025-09-20,2026-09-13
 20250921-00003182,south_jakarta,female,organic,2025-09-21,2026-12-06
 20250921-00003183,south_tangerang,female,paid,2025-09-21,2026-09-08
 20250921-00003184,east_jakarta,female,organic,2025-09-21,2025-10-25
-20250921-00003185,east_jakarta,male,organic,2025-09-21,2026-11-22
+20250921-00003185,east_jakarta,male,organic,2025-09-21,2026-12-09
 20250923-00003186,central_jakarta,male,organic,2025-09-23,2026-11-28
 20250923-00003187,central_jakarta,female,paid,2025-09-23,2026-11-27
 20250923-00003188,south_jakarta,male,organic,2025-09-23,2026-03-06
@@ -3204,7 +3204,7 @@ user_id,city,gender,acquisition_channel,registered_date,last_active_date
 20250926-00003203,south_jakarta,female,paid,2025-09-26,2026-08-22
 20250926-00003204,south_jakarta,female,organic,2025-09-26,2026-01-03
 20250926-00003205,east_jakarta,female,organic,2025-09-26,2025-12-12
-20250926-00003206,west_jakarta,female,paid,2025-09-26,2026-12-05
+20250926-00003206,west_jakarta,female,paid,2025-09-26,2026-12-09
 20250926-00003207,west_jakarta,female,organic,2025-09-26,2026-10-12
 20250927-00003208,south_tangerang,female,organic,2025-09-27,2026-02-05
 20250927-00003209,tangerang_city,male,organic,2025-09-27,2026-01-17
@@ -3263,7 +3263,7 @@ user_id,city,gender,acquisition_channel,registered_date,last_active_date
 20251027-00003262,tangerang_city,female,paid,2025-10-27,2026-03-19
 20251027-00003263,west_jakarta,male,organic,2025-10-27,2026-11-20
 20251028-00003264,south_tangerang,female,organic,2025-10-28,2026-11-29
-20251028-00003265,south_jakarta,male,organic,2025-10-28,2026-12-07
+20251028-00003265,south_jakarta,male,organic,2025-10-28,2026-12-09
 20251028-00003266,east_jakarta,female,organic,2025-10-28,2026-11-29
 20251028-00003267,central_jakarta,female,paid,2025-10-28,2026-12-06
 20251029-00003268,south_jakarta,female,organic,2025-10-29,2026-11-15
@@ -3308,8 +3308,8 @@ user_id,city,gender,acquisition_channel,registered_date,last_active_date
 20251110-00003307,central_jakarta,female,organic,2025-11-10,2026-11-14
 20251110-00003308,tangerang_city,female,organic,2025-11-10,2026-10-02
 20251110-00003309,south_jakarta,female,organic,2025-11-10,2026-11-01
-20251111-00003310,south_tangerang,female,organic,2025-11-11,2026-12-08
-20251111-00003311,east_jakarta,male,organic,2025-11-11,2026-11-29
+20251111-00003310,south_tangerang,female,organic,2025-11-11,2026-12-09
+20251111-00003311,east_jakarta,male,organic,2025-11-11,2026-12-09
 20251112-00003312,west_jakarta,female,organic,2025-11-12,2026-11-01
 20251112-00003313,tangerang_city,male,paid,2025-11-12,2026-12-06
 20251112-00003314,west_jakarta,female,organic,2025-11-12,2026-11-26
@@ -3462,7 +3462,7 @@ user_id,city,gender,acquisition_channel,registered_date,last_active_date
 20260103-00003461,north_jakarta,female,organic,2026-01-03,2026-01-03
 20260103-00003462,south_tangerang,male,organic,2026-01-03,2026-06-30
 20260103-00003463,east_jakarta,female,paid,2026-01-03,2026-01-03
-20260103-00003464,north_jakarta,male,organic,2026-01-03,2026-11-30
+20260103-00003464,north_jakarta,male,organic,2026-01-03,2026-12-09
 20260103-00003465,tangerang_city,male,organic,2026-01-03,2026-12-06
 20260103-00003466,south_jakarta,female,paid,2026-01-03,2026-10-13
 20260104-00003467,tangerang_city,male,paid,2026-01-04,2026-05-16
@@ -3485,7 +3485,7 @@ user_id,city,gender,acquisition_channel,registered_date,last_active_date
 20260112-00003484,east_jakarta,female,paid,2026-01-12,2026-08-01
 20260112-00003485,south_jakarta,female,paid,2026-01-12,2026-11-28
 20260112-00003486,west_jakarta,female,organic,2026-01-12,2026-12-05
-20260112-00003487,central_jakarta,female,organic,2026-01-12,2026-11-29
+20260112-00003487,central_jakarta,female,organic,2026-01-12,2026-12-09
 20260113-00003488,west_jakarta,male,organic,2026-01-13,2026-01-17
 20260113-00003489,central_jakarta,male,organic,2026-01-13,2026-03-16
 20260114-00003490,east_jakarta,female,organic,2026-01-14,2026-12-03
@@ -3493,7 +3493,7 @@ user_id,city,gender,acquisition_channel,registered_date,last_active_date
 20260114-00003492,south_tangerang,female,organic,2026-01-14,2026-11-29
 20260115-00003493,south_jakarta,female,paid,2026-01-15,2026-11-04
 20260116-00003494,south_jakarta,male,organic,2026-01-16,2026-03-01
-20260117-00003495,west_jakarta,male,organic,2026-01-17,2026-12-06
+20260117-00003495,west_jakarta,male,organic,2026-01-17,2026-12-09
 20260117-00003496,east_jakarta,male,paid,2026-01-17,2026-01-23
 20260118-00003497,south_jakarta,female,organic,2026-01-18,2026-11-28
 20260118-00003498,west_jakarta,male,organic,2026-01-18,2026-02-15
@@ -3525,7 +3525,7 @@ user_id,city,gender,acquisition_channel,registered_date,last_active_date
 20260126-00003524,south_tangerang,female,paid,2026-01-26,2026-12-06
 20260126-00003525,north_jakarta,female,organic,2026-01-26,2026-12-06
 20260126-00003526,east_jakarta,female,organic,2026-01-26,2026-11-29
-20260127-00003527,south_jakarta,female,organic,2026-01-27,2026-12-06
+20260127-00003527,south_jakarta,female,organic,2026-01-27,2026-12-09
 20260128-00003528,west_jakarta,male,paid,2026-01-28,2026-07-25
 20260129-00003529,north_jakarta,female,organic,2026-01-29,2026-10-17
 20260130-00003530,west_jakarta,female,organic,2026-01-30,2026-01-30
@@ -3539,7 +3539,7 @@ user_id,city,gender,acquisition_channel,registered_date,last_active_date
 20260201-00003538,east_jakarta,male,organic,2026-02-01,2026-02-07
 20260201-00003539,tangerang_city,male,paid,2026-02-01,2026-12-05
 20260201-00003540,east_jakarta,male,organic,2026-02-01,2026-08-29
-20260201-00003541,south_tangerang,female,organic,2026-02-01,2026-11-28
+20260201-00003541,south_tangerang,female,organic,2026-02-01,2026-12-09
 20260201-00003542,central_jakarta,female,organic,2026-02-01,2026-11-29
 20260201-00003543,south_jakarta,female,paid,2026-02-01,2026-11-29
 20260201-00003544,south_jakarta,female,organic,2026-02-01,2026-11-17
@@ -3583,7 +3583,7 @@ user_id,city,gender,acquisition_channel,registered_date,last_active_date
 20260211-00003582,central_jakarta,male,paid,2026-02-11,2026-12-02
 20260211-00003583,west_jakarta,female,organic,2026-02-11,2026-12-05
 20260211-00003584,north_jakarta,female,paid,2026-02-11,2026-11-29
-20260212-00003585,south_jakarta,female,organic,2026-02-12,2026-05-17
+20260212-00003585,south_jakarta,female,organic,2026-02-12,2026-12-09
 20260212-00003586,east_jakarta,male,organic,2026-02-12,2026-11-30
 20260213-00003587,east_jakarta,female,paid,2026-02-13,2026-12-05
 20260213-00003588,south_jakarta,female,paid,2026-02-13,2026-12-05
@@ -3602,12 +3602,12 @@ user_id,city,gender,acquisition_channel,registered_date,last_active_date
 20260217-00003601,east_jakarta,female,organic,2026-02-17,2026-10-29
 20260218-00003602,north_jakarta,female,paid,2026-02-18,2026-11-14
 20260218-00003603,south_jakarta,female,organic,2026-02-18,2026-11-25
-20260218-00003604,east_jakarta,female,organic,2026-02-18,2026-12-06
+20260218-00003604,east_jakarta,female,organic,2026-02-18,2026-12-09
 20260219-00003605,west_jakarta,male,organic,2026-02-19,2026-03-28
 20260219-00003606,north_jakarta,male,organic,2026-02-19,2026-04-29
 20260220-00003607,south_jakarta,female,organic,2026-02-20,2026-12-02
 20260220-00003608,south_jakarta,female,paid,2026-02-20,2026-04-18
-20260221-00003609,central_jakarta,male,paid,2026-02-21,2026-11-29
+20260221-00003609,central_jakarta,male,paid,2026-02-21,2026-12-09
 20260221-00003610,central_jakarta,male,organic,2026-02-21,2026-11-30
 20260221-00003611,west_jakarta,female,paid,2026-02-21,2026-11-13
 20260221-00003612,north_jakarta,male,paid,2026-02-21,2026-12-04
@@ -3625,7 +3625,7 @@ user_id,city,gender,acquisition_channel,registered_date,last_active_date
 20260222-00003624,east_jakarta,male,organic,2026-02-22,2026-02-22
 20260223-00003625,south_jakarta,male,organic,2026-02-23,2026-11-18
 20260223-00003626,tangerang_city,male,paid,2026-02-23,2026-09-23
-20260224-00003627,tangerang_city,male,organic,2026-02-24,2026-12-05
+20260224-00003627,tangerang_city,male,organic,2026-02-24,2026-12-09
 20260224-00003628,east_jakarta,female,organic,2026-02-24,2026-02-27
 20260225-00003629,tangerang_city,female,paid,2026-02-25,2026-08-28
 20260225-00003630,south_jakarta,male,organic,2026-02-25,2026-11-13
@@ -3644,9 +3644,9 @@ user_id,city,gender,acquisition_channel,registered_date,last_active_date
 20260228-00003643,central_jakarta,male,organic,2026-02-28,2026-10-25
 20260301-00003644,west_jakarta,female,paid,2026-03-01,2026-11-28
 20260301-00003645,south_tangerang,female,paid,2026-03-01,2026-12-06
-20260302-00003646,central_jakarta,female,paid,2026-03-02,2026-11-15
-20260302-00003647,south_jakarta,female,paid,2026-03-02,2026-12-05
-20260302-00003648,south_jakarta,male,paid,2026-03-02,2026-12-04
+20260302-00003646,central_jakarta,female,paid,2026-03-02,2026-12-09
+20260302-00003647,south_jakarta,female,paid,2026-03-02,2026-12-09
+20260302-00003648,south_jakarta,male,paid,2026-03-02,2026-12-09
 20260303-00003649,south_jakarta,male,paid,2026-03-03,2026-12-06
 20260303-00003650,east_jakarta,male,organic,2026-03-03,2026-12-02
 20260304-00003651,tangerang_city,female,organic,2026-03-04,2026-11-20
@@ -3671,7 +3671,7 @@ user_id,city,gender,acquisition_channel,registered_date,last_active_date
 20260309-00003670,south_jakarta,female,organic,2026-03-09,2026-03-15
 20260309-00003671,west_jakarta,male,paid,2026-03-09,2026-03-29
 20260309-00003672,west_jakarta,female,organic,2026-03-09,2026-11-27
-20260309-00003673,south_jakarta,male,organic,2026-03-09,2026-12-06
+20260309-00003673,south_jakarta,male,organic,2026-03-09,2026-12-09
 20260310-00003674,central_jakarta,female,paid,2026-03-10,2026-12-06
 20260310-00003675,central_jakarta,male,paid,2026-03-10,2026-09-27
 20260310-00003676,east_jakarta,female,paid,2026-03-10,2026-12-05
@@ -3689,7 +3689,7 @@ user_id,city,gender,acquisition_channel,registered_date,last_active_date
 20260315-00003688,south_jakarta,female,organic,2026-03-15,2026-08-29
 20260315-00003689,central_jakarta,female,organic,2026-03-15,2026-11-24
 20260316-00003690,east_jakarta,female,paid,2026-03-16,2026-11-11
-20260316-00003691,south_tangerang,male,paid,2026-03-16,2026-11-14
+20260316-00003691,south_tangerang,male,paid,2026-03-16,2026-12-09
 20260316-00003692,north_jakarta,male,paid,2026-03-16,2026-11-20
 20260317-00003693,west_jakarta,female,organic,2026-03-17,2026-05-29
 20260317-00003694,south_jakarta,female,organic,2026-03-17,2026-10-31
@@ -3724,7 +3724,7 @@ user_id,city,gender,acquisition_channel,registered_date,last_active_date
 20260327-00003723,west_jakarta,male,organic,2026-03-27,2026-11-13
 20260328-00003724,south_jakarta,female,organic,2026-03-28,2026-11-28
 20260328-00003725,tangerang_city,female,organic,2026-03-28,2026-09-20
-20260328-00003726,south_jakarta,male,organic,2026-03-28,2026-12-06
+20260328-00003726,south_jakarta,male,organic,2026-03-28,2026-12-09
 20260328-00003727,central_jakarta,male,organic,2026-03-28,2026-12-05
 20260328-00003728,central_jakarta,male,organic,2026-03-28,2026-10-11
 20260329-00003729,south_jakarta,male,organic,2026-03-29,2026-12-06
@@ -3750,7 +3750,7 @@ user_id,city,gender,acquisition_channel,registered_date,last_active_date
 20260406-00003749,tangerang_city,female,organic,2026-04-06,2026-12-01
 20260406-00003750,north_jakarta,female,paid,2026-04-06,2026-11-22
 20260406-00003751,west_jakarta,male,paid,2026-04-06,2026-11-12
-20260407-00003752,south_tangerang,female,paid,2026-04-07,2026-11-28
+20260407-00003752,south_tangerang,female,paid,2026-04-07,2026-12-09
 20260407-00003753,east_jakarta,female,organic,2026-04-07,2026-12-06
 20260407-00003754,tangerang_city,female,organic,2026-04-07,2026-05-08
 20260407-00003755,central_jakarta,female,paid,2026-04-07,2026-11-29
@@ -3784,14 +3784,14 @@ user_id,city,gender,acquisition_channel,registered_date,last_active_date
 20260416-00003783,south_jakarta,male,paid,2026-04-16,2026-12-05
 20260416-00003784,south_jakarta,female,paid,2026-04-16,2026-04-16
 20260416-00003785,east_jakarta,male,paid,2026-04-16,2026-11-22
-20260418-00003786,south_jakarta,female,paid,2026-04-18,2026-10-19
-20260418-00003787,east_jakarta,female,organic,2026-04-18,2026-12-04
+20260418-00003786,south_jakarta,female,paid,2026-04-18,2026-12-09
+20260418-00003787,east_jakarta,female,organic,2026-04-18,2026-12-09
 20260418-00003788,central_jakarta,male,organic,2026-04-18,2026-09-05
 20260418-00003789,central_jakarta,male,paid,2026-04-18,2026-11-11
 20260418-00003790,west_jakarta,male,paid,2026-04-18,2026-04-21
 20260418-00003791,south_jakarta,male,organic,2026-04-18,2026-08-12
 20260418-00003792,north_jakarta,female,organic,2026-04-18,2026-05-31
-20260418-00003793,south_jakarta,male,organic,2026-04-18,2026-12-06
+20260418-00003793,south_jakarta,male,organic,2026-04-18,2026-12-09
 20260418-00003794,south_jakarta,female,organic,2026-04-18,2026-11-29
 20260419-00003795,west_jakarta,female,organic,2026-04-19,2026-10-19
 20260419-00003796,east_jakarta,male,organic,2026-04-19,2026-05-10
@@ -3809,7 +3809,7 @@ user_id,city,gender,acquisition_channel,registered_date,last_active_date
 20260421-00003808,south_jakarta,female,paid,2026-04-21,2026-12-07
 20260423-00003809,west_jakarta,male,organic,2026-04-23,2026-12-08
 20260423-00003810,south_jakarta,male,paid,2026-04-23,2026-11-21
-20260423-00003811,east_jakarta,male,paid,2026-04-23,2026-12-06
+20260423-00003811,east_jakarta,male,paid,2026-04-23,2026-12-09
 20260423-00003812,east_jakarta,female,organic,2026-04-23,2026-11-14
 20260424-00003813,west_jakarta,male,paid,2026-04-24,2026-12-05
 20260424-00003814,central_jakarta,female,organic,2026-04-24,2026-05-31
@@ -3851,7 +3851,7 @@ user_id,city,gender,acquisition_channel,registered_date,last_active_date
 20260503-00003850,tangerang_city,male,paid,2026-05-03,2026-12-01
 20260504-00003851,tangerang_city,male,organic,2026-05-04,2026-05-22
 20260504-00003852,west_jakarta,female,organic,2026-05-04,2026-10-17
-20260504-00003853,east_jakarta,female,organic,2026-05-04,2026-11-28
+20260504-00003853,east_jakarta,female,organic,2026-05-04,2026-12-09
 20260505-00003854,central_jakarta,female,organic,2026-05-05,2026-11-22
 20260505-00003855,east_jakarta,female,paid,2026-05-05,2026-11-20
 20260505-00003856,tangerang_city,male,organic,2026-05-05,2026-11-27
@@ -3882,7 +3882,7 @@ user_id,city,gender,acquisition_channel,registered_date,last_active_date
 20260514-00003881,east_jakarta,male,paid,2026-05-14,2026-10-08
 20260515-00003882,south_jakarta,female,organic,2026-05-15,2026-11-11
 20260515-00003883,central_jakarta,female,organic,2026-05-15,2026-12-02
-20260516-00003884,west_jakarta,female,organic,2026-05-16,2026-12-05
+20260516-00003884,west_jakarta,female,organic,2026-05-16,2026-12-09
 20260517-00003885,east_jakarta,female,paid,2026-05-17,2026-07-18
 20260517-00003886,north_jakarta,female,paid,2026-05-17,2026-09-15
 20260517-00003887,north_jakarta,male,organic,2026-05-17,2026-12-04
@@ -3891,7 +3891,7 @@ user_id,city,gender,acquisition_channel,registered_date,last_active_date
 20260517-00003890,central_jakarta,male,organic,2026-05-17,2026-12-06
 20260518-00003891,east_jakarta,female,paid,2026-05-18,2026-12-06
 20260519-00003892,west_jakarta,male,paid,2026-05-19,2026-12-06
-20260519-00003893,south_tangerang,male,organic,2026-05-19,2026-11-22
+20260519-00003893,south_tangerang,male,organic,2026-05-19,2026-12-09
 20260519-00003894,east_jakarta,male,organic,2026-05-19,2026-12-06
 20260519-00003895,north_jakarta,male,paid,2026-05-19,2026-12-05
 20260520-00003896,south_jakarta,female,paid,2026-05-20,2026-05-23
@@ -3910,7 +3910,7 @@ user_id,city,gender,acquisition_channel,registered_date,last_active_date
 20260523-00003909,tangerang_city,female,paid,2026-05-23,2026-11-28
 20260523-00003910,central_jakarta,female,organic,2026-05-23,2026-11-07
 20260523-00003911,east_jakarta,male,organic,2026-05-23,2026-12-06
-20260523-00003912,south_jakarta,male,paid,2026-05-23,2026-11-28
+20260523-00003912,south_jakarta,male,paid,2026-05-23,2026-12-09
 20260524-00003913,north_jakarta,male,organic,2026-05-24,2026-11-13
 20260524-00003914,tangerang_city,female,organic,2026-05-24,2026-09-12
 20260525-00003915,south_jakarta,female,paid,2026-05-25,2026-12-06
@@ -3922,7 +3922,7 @@ user_id,city,gender,acquisition_channel,registered_date,last_active_date
 20260527-00003921,south_jakarta,female,organic,2026-05-27,2026-12-06
 20260527-00003922,south_jakarta,male,paid,2026-05-27,2026-09-05
 20260528-00003923,west_jakarta,female,organic,2026-05-28,2026-12-06
-20260528-00003924,tangerang_city,male,paid,2026-05-28,2026-12-06
+20260528-00003924,tangerang_city,male,paid,2026-05-28,2026-12-09
 20260528-00003925,central_jakarta,female,organic,2026-05-28,2026-12-06
 20260529-00003926,south_jakarta,female,paid,2026-05-29,2026-12-05
 20260529-00003927,west_jakarta,male,paid,2026-05-29,2026-12-06
@@ -3940,7 +3940,7 @@ user_id,city,gender,acquisition_channel,registered_date,last_active_date
 20260601-00003939,east_jakarta,female,paid,2026-06-01,2026-12-07
 20260601-00003940,east_jakarta,female,paid,2026-06-01,2026-11-07
 20260601-00003941,south_jakarta,female,organic,2026-06-01,2026-08-22
-20260602-00003942,south_tangerang,female,paid,2026-06-02,2026-12-04
+20260602-00003942,south_tangerang,female,paid,2026-06-02,2026-12-09
 20260602-00003943,south_jakarta,male,paid,2026-06-02,2026-11-28
 20260603-00003944,east_jakarta,female,organic,2026-06-03,2026-12-06
 20260603-00003945,west_jakarta,female,paid,2026-06-03,2026-12-07
@@ -3969,7 +3969,7 @@ user_id,city,gender,acquisition_channel,registered_date,last_active_date
 20260614-00003968,central_jakarta,male,organic,2026-06-14,2026-11-29
 20260614-00003969,east_jakarta,male,paid,2026-06-14,2026-11-29
 20260614-00003970,south_jakarta,male,organic,2026-06-14,2026-12-02
-20260614-00003971,east_jakarta,male,organic,2026-06-14,2026-11-29
+20260614-00003971,east_jakarta,male,organic,2026-06-14,2026-12-09
 20260615-00003972,south_jakarta,female,paid,2026-06-15,2026-12-05
 20260616-00003973,west_jakarta,male,paid,2026-06-16,2026-12-01
 20260617-00003974,tangerang_city,male,paid,2026-06-17,2026-12-08
@@ -3987,9 +3987,9 @@ user_id,city,gender,acquisition_channel,registered_date,last_active_date
 20260622-00003986,south_jakarta,male,organic,2026-06-22,2026-10-21
 20260622-00003987,south_jakarta,female,organic,2026-06-22,2026-12-01
 20260622-00003988,central_jakarta,female,paid,2026-06-22,2026-06-22
-20260623-00003989,west_jakarta,male,organic,2026-06-23,2026-11-17
+20260623-00003989,west_jakarta,male,organic,2026-06-23,2026-12-09
 20260623-00003990,south_tangerang,male,paid,2026-06-23,2026-12-06
-20260623-00003991,south_jakarta,male,paid,2026-06-23,2026-11-15
+20260623-00003991,south_jakarta,male,paid,2026-06-23,2026-12-09
 20260624-00003992,south_jakarta,male,organic,2026-06-24,2026-12-06
 20260624-00003993,central_jakarta,male,organic,2026-06-24,2026-06-24
 20260625-00003994,south_jakarta,male,paid,2026-06-25,2026-12-06
@@ -4077,7 +4077,7 @@ user_id,city,gender,acquisition_channel,registered_date,last_active_date
 20260719-00004076,east_jakarta,female,paid,2026-07-19,2026-12-05
 20260719-00004077,tangerang_city,female,paid,2026-07-19,2026-07-19
 20260719-00004078,west_jakarta,female,paid,2026-07-19,2026-10-24
-20260719-00004079,central_jakarta,female,organic,2026-07-19,2026-12-08
+20260719-00004079,central_jakarta,female,organic,2026-07-19,2026-12-09
 20260719-00004080,north_jakarta,male,organic,2026-07-19,2026-11-27
 20260720-00004081,central_jakarta,female,organic,2026-07-20,2026-12-05
 20260720-00004082,south_jakarta,male,paid,2026-07-20,2026-12-05
@@ -4093,10 +4093,10 @@ user_id,city,gender,acquisition_channel,registered_date,last_active_date
 20260722-00004092,south_tangerang,female,organic,2026-07-22,2026-11-27
 20260722-00004093,west_jakarta,male,organic,2026-07-22,2026-11-15
 20260722-00004094,west_jakarta,male,organic,2026-07-22,2026-11-14
-20260723-00004095,east_jakarta,male,paid,2026-07-23,2026-12-06
+20260723-00004095,east_jakarta,male,paid,2026-07-23,2026-12-09
 20260723-00004096,south_jakarta,male,organic,2026-07-23,2026-12-06
 20260723-00004097,east_jakarta,female,organic,2026-07-23,2026-12-03
-20260723-00004098,east_jakarta,female,organic,2026-07-23,2026-11-18
+20260723-00004098,east_jakarta,female,organic,2026-07-23,2026-12-09
 20260724-00004099,east_jakarta,male,organic,2026-07-24,2026-09-04
 20260724-00004100,north_jakarta,male,paid,2026-07-24,2026-12-05
 20260725-00004101,central_jakarta,male,paid,2026-07-25,2026-12-02
@@ -4135,8 +4135,8 @@ user_id,city,gender,acquisition_channel,registered_date,last_active_date
 20260805-00004134,tangerang_city,male,paid,2026-08-05,2026-12-06
 20260805-00004135,south_jakarta,male,organic,2026-08-05,2026-08-25
 20260806-00004136,west_jakarta,female,paid,2026-08-06,2026-12-06
-20260806-00004137,central_jakarta,male,paid,2026-08-06,2026-11-25
-20260806-00004138,tangerang_city,male,paid,2026-08-06,2026-12-05
+20260806-00004137,central_jakarta,male,paid,2026-08-06,2026-12-09
+20260806-00004138,tangerang_city,male,paid,2026-08-06,2026-12-09
 20260806-00004139,south_jakarta,female,paid,2026-08-06,2026-08-06
 20260806-00004140,north_jakarta,male,paid,2026-08-06,2026-12-06
 20260807-00004141,east_jakarta,female,organic,2026-08-07,2026-11-10
@@ -4192,7 +4192,7 @@ user_id,city,gender,acquisition_channel,registered_date,last_active_date
 20260820-00004191,west_jakarta,male,organic,2026-08-20,2026-10-09
 20260820-00004192,south_tangerang,male,organic,2026-08-20,2026-12-07
 20260822-00004193,east_jakarta,female,paid,2026-08-22,2026-11-29
-20260822-00004194,south_jakarta,female,organic,2026-08-22,2026-12-06
+20260822-00004194,south_jakarta,female,organic,2026-08-22,2026-12-09
 20260822-00004195,east_jakarta,female,paid,2026-08-22,2026-08-22
 20260823-00004196,west_jakarta,male,organic,2026-08-23,2026-11-21
 20260823-00004197,south_jakarta,female,paid,2026-08-23,2026-09-26
@@ -4217,14 +4217,14 @@ user_id,city,gender,acquisition_channel,registered_date,last_active_date
 20260829-00004216,east_jakarta,female,organic,2026-08-29,2026-08-29
 20260829-00004217,north_jakarta,male,organic,2026-08-29,2026-10-17
 20260829-00004218,south_jakarta,male,organic,2026-08-29,2026-10-14
-20260830-00004219,south_tangerang,female,organic,2026-08-30,2026-12-01
+20260830-00004219,south_tangerang,female,organic,2026-08-30,2026-12-09
 20260830-00004220,east_jakarta,female,organic,2026-08-30,2026-08-30
 20260830-00004221,west_jakarta,female,paid,2026-08-30,2026-11-05
 20260830-00004222,west_jakarta,male,paid,2026-08-30,2026-12-01
 20260830-00004223,east_jakarta,female,paid,2026-08-30,2026-12-08
 20260830-00004224,central_jakarta,male,paid,2026-08-30,2026-11-29
 20260831-00004225,tangerang_city,female,paid,2026-08-31,2026-10-13
-20260831-00004226,west_jakarta,female,paid,2026-08-31,2026-11-30
+20260831-00004226,west_jakarta,female,paid,2026-08-31,2026-12-09
 20260901-00004227,central_jakarta,male,paid,2026-09-01,2026-11-27
 20260901-00004228,east_jakarta,male,organic,2026-09-01,2026-11-23
 20260901-00004229,north_jakarta,male,organic,2026-09-01,2026-11-22
@@ -4233,7 +4233,7 @@ user_id,city,gender,acquisition_channel,registered_date,last_active_date
 20260902-00004232,tangerang_city,male,paid,2026-09-02,2026-12-05
 20260902-00004233,east_jakarta,female,organic,2026-09-02,2026-12-04
 20260902-00004234,west_jakarta,male,paid,2026-09-02,2026-09-27
-20260902-00004235,central_jakarta,male,paid,2026-09-02,2026-11-22
+20260902-00004235,central_jakarta,male,paid,2026-09-02,2026-12-09
 20260903-00004236,west_jakarta,male,paid,2026-09-03,2026-12-06
 20260903-00004237,south_tangerang,female,organic,2026-09-03,2026-11-25
 20260903-00004238,tangerang_city,male,organic,2026-09-03,2026-12-06
@@ -4251,11 +4251,11 @@ user_id,city,gender,acquisition_channel,registered_date,last_active_date
 20260905-00004250,central_jakarta,female,organic,2026-09-05,2026-11-28
 20260905-00004251,north_jakarta,female,organic,2026-09-05,2026-09-15
 20260906-00004252,south_jakarta,female,organic,2026-09-06,2026-12-06
-20260906-00004253,south_jakarta,male,organic,2026-09-06,2026-11-29
+20260906-00004253,south_jakarta,male,organic,2026-09-06,2026-12-09
 20260906-00004254,west_jakarta,male,paid,2026-09-06,2026-11-30
 20260906-00004255,north_jakarta,female,paid,2026-09-06,2026-12-01
 20260906-00004256,east_jakarta,female,organic,2026-09-06,2026-11-30
-20260907-00004257,south_jakarta,male,paid,2026-09-07,2026-12-02
+20260907-00004257,south_jakarta,male,paid,2026-09-07,2026-12-09
 20260907-00004258,north_jakarta,male,paid,2026-09-07,2026-11-25
 20260908-00004259,central_jakarta,male,organic,2026-09-08,2026-11-15
 20260908-00004260,west_jakarta,female,organic,2026-09-08,2026-10-03
@@ -4266,7 +4266,7 @@ user_id,city,gender,acquisition_channel,registered_date,last_active_date
 20260909-00004265,west_jakarta,female,organic,2026-09-09,2026-11-29
 20260910-00004266,central_jakarta,female,paid,2026-09-10,2026-12-06
 20260910-00004267,central_jakarta,male,organic,2026-09-10,2026-12-04
-20260910-00004268,west_jakarta,male,organic,2026-09-10,2026-12-08
+20260910-00004268,west_jakarta,male,organic,2026-09-10,2026-12-09
 20260910-00004269,south_jakarta,male,paid,2026-09-10,2026-12-05
 20260911-00004270,south_jakarta,female,paid,2026-09-11,2026-11-04
 20260911-00004271,east_jakarta,female,organic,2026-09-11,2026-10-17
@@ -4279,7 +4279,7 @@ user_id,city,gender,acquisition_channel,registered_date,last_active_date
 20260913-00004278,north_jakarta,female,organic,2026-09-13,2026-09-13
 20260913-00004279,south_tangerang,male,paid,2026-09-13,2026-11-08
 20260913-00004280,south_jakarta,male,organic,2026-09-13,2026-12-03
-20260913-00004281,east_jakarta,male,paid,2026-09-13,2026-12-07
+20260913-00004281,east_jakarta,male,paid,2026-09-13,2026-12-09
 20260913-00004282,south_jakarta,male,paid,2026-09-13,2026-12-08
 20260913-00004283,central_jakarta,male,organic,2026-09-13,2026-12-05
 20260914-00004284,north_jakarta,male,paid,2026-09-14,2026-12-05
@@ -4313,8 +4313,8 @@ user_id,city,gender,acquisition_channel,registered_date,last_active_date
 20260921-00004312,south_tangerang,male,organic,2026-09-21,2026-11-25
 20260921-00004313,central_jakarta,male,organic,2026-09-21,2026-10-24
 20260921-00004314,south_jakarta,female,paid,2026-09-21,2026-09-21
-20260921-00004315,south_jakarta,male,organic,2026-09-21,2026-12-01
-20260921-00004316,central_jakarta,female,paid,2026-09-21,2026-10-17
+20260921-00004315,south_jakarta,male,organic,2026-09-21,2026-12-09
+20260921-00004316,central_jakarta,female,paid,2026-09-21,2026-12-09
 20260922-00004317,central_jakarta,female,organic,2026-09-22,2026-11-05
 20260922-00004318,south_tangerang,female,organic,2026-09-22,2026-11-15
 20260923-00004319,central_jakarta,male,organic,2026-09-23,2026-12-02
@@ -4330,12 +4330,12 @@ user_id,city,gender,acquisition_channel,registered_date,last_active_date
 20260926-00004329,west_jakarta,female,organic,2026-09-26,2026-12-07
 20260926-00004330,south_jakarta,male,paid,2026-09-26,2026-12-05
 20260926-00004331,south_jakarta,female,organic,2026-09-26,2026-11-03
-20260926-00004332,tangerang_city,male,paid,2026-09-26,2026-12-08
+20260926-00004332,tangerang_city,male,paid,2026-09-26,2026-12-09
 20260927-00004333,tangerang_city,female,paid,2026-09-27,2026-09-30
 20260927-00004334,east_jakarta,male,paid,2026-09-27,2026-10-12
 20260927-00004335,west_jakarta,female,paid,2026-09-27,2026-11-20
 20260927-00004336,south_jakarta,female,organic,2026-09-27,2026-12-07
-20260927-00004337,east_jakarta,female,organic,2026-09-27,2026-11-01
+20260927-00004337,east_jakarta,female,organic,2026-09-27,2026-12-09
 20260927-00004338,north_jakarta,female,paid,2026-09-27,2026-11-29
 20260927-00004339,central_jakarta,female,paid,2026-09-27,2026-11-30
 20260928-00004340,east_jakarta,male,paid,2026-09-28,2026-10-16
@@ -4346,9 +4346,9 @@ user_id,city,gender,acquisition_channel,registered_date,last_active_date
 20260929-00004345,south_tangerang,male,organic,2026-09-29,2026-10-18
 20260929-00004346,south_tangerang,male,paid,2026-09-29,2026-11-27
 20260929-00004347,east_jakarta,male,paid,2026-09-29,2026-11-14
-20260930-00004348,west_jakarta,female,paid,2026-09-30,2026-10-24
-20260930-00004349,central_jakarta,female,paid,2026-09-30,2026-12-05
-20260930-00004350,central_jakarta,female,organic,2026-09-30,2026-11-29
+20260930-00004348,west_jakarta,female,paid,2026-09-30,2026-12-09
+20260930-00004349,central_jakarta,female,paid,2026-09-30,2026-12-09
+20260930-00004350,central_jakarta,female,organic,2026-09-30,2026-12-09
 20261001-00004351,tangerang_city,female,paid,2026-10-01,2026-11-26
 20261001-00004352,west_jakarta,male,organic,2026-10-01,2026-11-08
 20261002-00004353,north_jakarta,female,organic,2026-10-02,2026-11-29
@@ -4375,7 +4375,7 @@ user_id,city,gender,acquisition_channel,registered_date,last_active_date
 20261010-00004374,south_jakarta,female,organic,2026-10-10,2026-12-06
 20261010-00004375,south_jakarta,female,organic,2026-10-10,2026-10-23
 20261010-00004376,east_jakarta,female,organic,2026-10-10,2026-12-05
-20261010-00004377,west_jakarta,male,organic,2026-10-10,2026-11-21
+20261010-00004377,west_jakarta,male,organic,2026-10-10,2026-12-09
 20261010-00004378,south_jakarta,female,paid,2026-10-10,2026-12-05
 20261010-00004379,south_tangerang,male,organic,2026-10-10,2026-12-06
 20261010-00004380,tangerang_city,male,organic,2026-10-10,2026-11-22
@@ -4405,7 +4405,7 @@ user_id,city,gender,acquisition_channel,registered_date,last_active_date
 20261017-00004404,west_jakarta,male,paid,2026-10-17,2026-12-08
 20261018-00004405,west_jakarta,female,organic,2026-10-18,2026-11-15
 20261018-00004406,west_jakarta,female,organic,2026-10-18,2026-12-01
-20261018-00004407,north_jakarta,male,paid,2026-10-18,2026-11-29
+20261018-00004407,north_jakarta,male,paid,2026-10-18,2026-12-09
 20261018-00004408,north_jakarta,male,paid,2026-10-18,2026-11-22
 20261018-00004409,south_tangerang,male,organic,2026-10-18,2026-12-06
 20261019-00004410,tangerang_city,female,organic,2026-10-19,2026-11-27
@@ -4461,7 +4461,7 @@ user_id,city,gender,acquisition_channel,registered_date,last_active_date
 20261104-00004460,west_jakarta,male,organic,2026-11-04,2026-12-02
 20261104-00004461,south_tangerang,male,paid,2026-11-04,2026-11-22
 20261104-00004462,central_jakarta,male,paid,2026-11-04,2026-12-08
-20261104-00004463,west_jakarta,male,paid,2026-11-04,2026-11-04
+20261104-00004463,west_jakarta,male,paid,2026-11-04,2026-12-09
 20261104-00004464,west_jakarta,female,organic,2026-11-04,2026-12-06
 20261105-00004465,east_jakarta,female,organic,2026-11-05,2026-11-16
 20261106-00004466,east_jakarta,male,paid,2026-11-06,2026-12-06
@@ -4471,7 +4471,7 @@ user_id,city,gender,acquisition_channel,registered_date,last_active_date
 20261107-00004470,central_jakarta,male,organic,2026-11-07,2026-11-28
 20261107-00004471,west_jakarta,female,paid,2026-11-07,2026-11-29
 20261107-00004472,west_jakarta,male,organic,2026-11-07,2026-11-10
-20261108-00004473,east_jakarta,female,paid,2026-11-08,2026-11-18
+20261108-00004473,east_jakarta,female,paid,2026-11-08,2026-12-09
 20261108-00004474,west_jakarta,female,paid,2026-11-08,2026-11-21
 20261108-00004475,tangerang_city,female,paid,2026-11-08,2026-11-08
 20261109-00004476,tangerang_city,male,paid,2026-11-09,2026-12-03
@@ -4488,7 +4488,7 @@ user_id,city,gender,acquisition_channel,registered_date,last_active_date
 20261111-00004487,south_jakarta,male,organic,2026-11-11,2026-12-06
 20261111-00004488,south_jakarta,female,organic,2026-11-11,2026-12-05
 20261112-00004489,central_jakarta,female,paid,2026-11-12,2026-12-05
-20261112-00004490,central_jakarta,female,organic,2026-11-12,2026-12-05
+20261112-00004490,central_jakarta,female,organic,2026-11-12,2026-12-09
 20261113-00004491,central_jakarta,male,organic,2026-11-13,2026-11-25
 20261113-00004492,tangerang_city,female,organic,2026-11-13,2026-12-08
 20261113-00004493,north_jakarta,female,paid,2026-11-13,2026-11-24
@@ -4509,8 +4509,8 @@ user_id,city,gender,acquisition_channel,registered_date,last_active_date
 20261117-00004508,south_tangerang,female,paid,2026-11-17,2026-12-05
 20261118-00004509,south_tangerang,male,paid,2026-11-18,2026-11-18
 20261118-00004510,central_jakarta,male,paid,2026-11-18,2026-12-05
-20261119-00004511,east_jakarta,male,organic,2026-11-19,2026-11-28
-20261120-00004512,north_jakarta,female,organic,2026-11-20,2026-11-29
+20261119-00004511,east_jakarta,male,organic,2026-11-19,2026-12-09
+20261120-00004512,north_jakarta,female,organic,2026-11-20,2026-12-09
 20261120-00004513,north_jakarta,male,organic,2026-11-20,2026-12-04
 20261120-00004514,south_jakarta,female,paid,2026-11-20,2026-11-28
 20261120-00004515,south_tangerang,female,paid,2026-11-20,2026-11-21
@@ -4534,7 +4534,7 @@ user_id,city,gender,acquisition_channel,registered_date,last_active_date
 20261127-00004533,south_jakarta,male,paid,2026-11-27,2026-12-05
 20261128-00004534,west_jakarta,female,paid,2026-11-28,2026-11-28
 20261128-00004535,south_jakarta,male,paid,2026-11-28,2026-12-06
-20261128-00004536,east_jakarta,female,organic,2026-11-28,2026-11-28
+20261128-00004536,east_jakarta,female,organic,2026-11-28,2026-12-09
 20261128-00004537,south_jakarta,female,organic,2026-11-28,2026-11-28
 20261128-00004538,west_jakarta,male,organic,2026-11-28,2026-12-06
 20261128-00004539,tangerang_city,female,organic,2026-11-28,2026-11-29
@@ -4563,3 +4563,8 @@ user_id,city,gender,acquisition_channel,registered_date,last_active_date
 20261208-00004562,south_jakarta,male,paid,2026-12-08,2026-12-08
 20261208-00004563,central_jakarta,male,organic,2026-12-08,2026-12-08
 20261208-00004564,south_tangerang,female,paid,2026-12-08,2026-12-08
+20261209-00004565,central_jakarta,male,paid,2026-12-09,2026-12-09
+20261209-00004566,south_jakarta,male,paid,2026-12-09,2026-12-09
+20261209-00004567,west_jakarta,male,organic,2026-12-09,2026-12-09
+20261209-00004568,south_tangerang,male,paid,2026-12-09,2026-12-09
+20261209-00004569,west_jakarta,male,organic,2026-12-09,2026-12-09
